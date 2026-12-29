@@ -1,0 +1,19 @@
+# Bitácora personal
+CLAUDE.md
+
+# Datos que no se usan en el proyecto
+bank/
+bank-full.csv
+bank.csv
+bank-names.txt
+bank-additional/bank-additional.csv
+
+# Archivos del sistema y del editor
+__MACOSX/
+.DS_Store
+.Rhistory
+.vscode/
+.ipynb_checkpoints/
+
+# Credenciales
+.env
